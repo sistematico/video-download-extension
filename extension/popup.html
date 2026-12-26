@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<style>
+  :root { color-scheme: light dark; }
+  body { font: message-box; width: 300px; margin: 0; padding: 12px; }
+  button { width: 100%; padding: 8px; margin-bottom: 6px; }
+  label { display: flex; justify-content: space-between; align-items: center; padding: 4px 0; }
+  hr { border: 0; border-top: 1px solid color-mix(in srgb, currentColor 20%, transparent); }
+  #result { min-height: 1.3em; opacity: .8; }
+</style>
+<button id="download">Baixar esta página</button>
+<button id="force">Baixar de novo (forçar)</button>
+<div id="result" role="status"></div>
+<hr>
+<label>Monitorar vídeos abertos <input type="checkbox" id="enabled"></label>
+<div id="modes"></div>
+<script src="sites.js"></script>
+<script src="popup.js"></script>
+</html>

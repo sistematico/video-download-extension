@@ -1,0 +1,28 @@
+{
+  "manifest_version": 2,
+  "name": "VideoDown",
+  "version": "1.0",
+  "description": "Reconhece vídeos pelo endereço da página e envia para o ~/bin/video-down.sh.",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "video-down@lucas",
+      "strict_min_version": "128.0",
+      "data_collection_permissions": {"required": ["none"]}
+    }
+  },
+  "icons": {"128": "icons/icon.png"},
+  "permissions": [
+    "tabs", "storage", "notifications", "nativeMessaging",
+    "*://*.x.com/*", "*://*.twitter.com/*", "*://*.instagram.com/*", "*://*.facebook.com/*"
+  ],
+  "background": {"scripts": ["sites.js", "background.js"]},
+  "browser_action": {
+    "default_title": "VideoDown",
+    "default_icon": "icons/icon.png",
+    "default_popup": "popup.html"
+  },
+  "page_action": {
+    "default_title": "Baixar este vídeo",
+    "default_icon": "icons/icon.png"
+  }
+}
